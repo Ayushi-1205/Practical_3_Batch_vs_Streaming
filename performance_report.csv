@@ -1,0 +1,6 @@
+Metric,Batch Pipeline,Streaming Pipeline
+Latency,High (5-10 sec),Low (<1 sec)
+Throughput,High,Medium
+Fault Tolerance,Medium,High
+Complexity,Low,High
+Use Case,Daily Reports,Live Monitoring
